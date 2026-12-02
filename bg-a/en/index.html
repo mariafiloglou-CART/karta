@@ -83,6 +83,8 @@ h2{font-family:var(--display);font-weight:500;font-size:24px;margin:0;text-wrap:
 .chip.ok{background:var(--sage-soft);color:var(--sage)}
 .chip.hold{background:var(--warn-soft);color:var(--warn)}
 .chip.sold{background:transparent;color:var(--sold);border:1px solid var(--line)}
+.chip.na{background:transparent;color:var(--sold);border:1px solid var(--line)}
+.unit.na .u-main,.unit.na .u-meta{color:var(--sold)}
 .unit.sold .u-main,.unit.sold .u-meta{color:var(--sold)}
 .u-ask{grid-column:1 / -1;justify-self:start;margin-top:6px;font-size:14px;font-weight:600;color:var(--wa);text-decoration:none;
   border:1px solid var(--line);border-radius:999px;padding:5px 12px}
@@ -259,6 +261,7 @@ footer{font-size:12px;color:var(--muted);text-align:center}
       <li class="empty" id="empty" hidden>No apartment is available right now. Send me a message and I'll let you know first.</li>
     </ul>
   </section>
+
 
   <div>
     <a class="btn btn-outline" href="https://wa.me/306977407660?text=Hello%20Maria%2C%20I%20would%20like%20the%20floor%20plans%20and%20specifications%20for%20Blue%20%26%20Green%20A." target="_blank" rel="noopener">
